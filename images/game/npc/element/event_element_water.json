@@ -1,0 +1,59 @@
+{
+ "source_bitmap": "\u00c3\u00dd\u00c4\u00dd\u00b7\u00bf\u00b9\u00b0\u00c1\u00a4.bmp",
+ "color_key": [
+  0,
+  0,
+  255
+ ],
+ "frames": [
+  {
+   "rect": [
+    0,
+    0,
+    78,
+    37
+   ],
+   "collision": [
+    22,
+    3,
+    58,
+    34
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    40,
+    19
+   ]
+  },
+  {
+   "rect": [
+    0,
+    0,
+    78,
+    37
+   ],
+   "collision": [
+    22,
+    3,
+    58,
+    34
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    40,
+    19
+   ]
+  }
+ ],
+ "image": "event_element_water.png"
+}

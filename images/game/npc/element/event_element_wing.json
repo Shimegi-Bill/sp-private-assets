@@ -1,0 +1,107 @@
+{
+ "source_bitmap": "Wing.bmp",
+ "color_key": [
+  0,
+  0,
+  0
+ ],
+ "frames": [
+  {
+   "rect": [
+    4,
+    4,
+    78,
+    26
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    34,
+    13
+   ]
+  },
+  {
+   "rect": [
+    4,
+    41,
+    75,
+    65
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    34,
+    13
+   ]
+  },
+  {
+   "rect": [
+    5,
+    78,
+    78,
+    111
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    33,
+    13
+   ]
+  },
+  {
+   "rect": [
+    4,
+    41,
+    75,
+    65
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    34,
+    13
+   ]
+  }
+ ],
+ "image": "event_element_wing.png"
+}

@@ -1,0 +1,59 @@
+{
+ "source_bitmap": "\u00c3\u00dd\u00c4\u00dd\u00b8\u00b4\u00ba\u00d2\u00c1\u00a4.bmp",
+ "color_key": [
+  0,
+  0,
+  0
+ ],
+ "frames": [
+  {
+   "rect": [
+    0,
+    0,
+    78,
+    37
+   ],
+   "collision": [
+    25,
+    0,
+    54,
+    37
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    40,
+    19
+   ]
+  },
+  {
+   "rect": [
+    0,
+    0,
+    78,
+    37
+   ],
+   "collision": [
+    25,
+    0,
+    54,
+    37
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    40,
+    19
+   ]
+  }
+ ],
+ "image": "event_element_fire.png"
+}

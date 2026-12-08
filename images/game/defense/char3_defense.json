@@ -1,0 +1,59 @@
+{
+ "source_bitmap": "char3_defense-d.bmp",
+ "color_key": [
+  0,
+  0,
+  0
+ ],
+ "frames": [
+  {
+   "rect": [
+    0,
+    0,
+    99,
+    97
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    54,
+    48
+   ]
+  },
+  {
+   "rect": [
+    99,
+    0,
+    192,
+    93
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    48,
+    42
+   ]
+  }
+ ],
+ "image": "char3_defense.png"
+}

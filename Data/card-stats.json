@@ -1,0 +1,928 @@
+{
+ "levelScale": [
+  0.25,
+  1.0
+ ],
+ "cards": {
+  "1111": [
+   {
+    "base": 3.0,
+    "up": "Attack time +%.5g%%",
+    "down": "Attack time -%.5g%%"
+   },
+   {
+    "base": 27.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": 18.0,
+    "up": "Knockback +%.5g%%",
+    "down": "Knockback -%.5g%%"
+   },
+   {
+    "base": -15.0,
+    "up": "MP usage +%.5g%%",
+    "down": "MP usage -%.5g%%"
+   },
+   {
+    "base": 0.0,
+    "up": "Projectile speed +%.5g%%",
+    "down": "Projectile speed -%.5g%%"
+   }
+  ],
+  "1112": [
+   {
+    "base": -6.0,
+    "up": "Attack time +%.5g%%",
+    "down": "Attack time -%.5g%%"
+   },
+   {
+    "base": 18.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": 15.0,
+    "up": "Knockback +%.5g%%",
+    "down": "Knockback -%.5g%%"
+   },
+   {
+    "base": -9.0,
+    "up": "MP usage +%.5g%%",
+    "down": "MP usage -%.5g%%"
+   },
+   {
+    "base": 3.0,
+    "up": "Projectile speed +%.5g%%",
+    "down": "Projectile speed -%.5g%%"
+   }
+  ],
+  "1113": [
+   {
+    "base": -12.0,
+    "up": "Attack time +%.5g%%",
+    "down": "Attack time -%.5g%%"
+   },
+   {
+    "base": 0.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": -6.0,
+    "up": "Knockback +%.5g%%",
+    "down": "Knockback -%.5g%%"
+   },
+   {
+    "base": -15.0,
+    "up": "MP usage +%.5g%%",
+    "down": "MP usage -%.5g%%"
+   }
+  ],
+  "1114": [
+   {
+    "base": -12.0,
+    "up": "Attack time +%.5g%%",
+    "down": "Attack time -%.5g%%"
+   },
+   {
+    "base": -3.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": 0.0,
+    "up": "Knockback +%.5g%%",
+    "down": "Knockback -%.5g%%"
+   },
+   {
+    "base": -6.0,
+    "up": "MP usage +%.5g%%",
+    "down": "MP usage -%.5g%%"
+   },
+   {
+    "base": 15.0,
+    "up": "Projectile speed +%.5g%%",
+    "down": "Projectile speed -%.5g%%"
+   }
+  ],
+  "1121": [
+   {
+    "base": 12.0,
+    "up": "Attack time +%.5g%%",
+    "down": "Attack time -%.5g%%"
+   },
+   {
+    "base": 39.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": 24.0,
+    "up": "Knockback +%.5g%%",
+    "down": "Knockback -%.5g%%"
+   },
+   {
+    "base": -9.0,
+    "up": "MP usage +%.5g%%",
+    "down": "MP usage -%.5g%%"
+   },
+   {
+    "base": 0.0,
+    "up": "Projectile speed +%.5g%%",
+    "down": "Projectile speed -%.5g%%"
+   }
+  ],
+  "1122": [
+   {
+    "base": -9.0,
+    "up": "Attack time +%.5g%%",
+    "down": "Attack time -%.5g%%"
+   },
+   {
+    "base": 33.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": 24.0,
+    "up": "Knockback +%.5g%%",
+    "down": "Knockback -%.5g%%"
+   },
+   {
+    "base": 12.0,
+    "up": "MP usage +%.5g%%",
+    "down": "MP usage -%.5g%%"
+   },
+   {
+    "base": -6.0,
+    "up": "Projectile speed +%.5g%%",
+    "down": "Projectile speed -%.5g%%"
+   }
+  ],
+  "1123": [
+   {
+    "base": -6.0,
+    "up": "Attack time +%.5g%%",
+    "down": "Attack time -%.5g%%"
+   },
+   {
+    "base": 9.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": 6.0,
+    "up": "Knockback +%.5g%%",
+    "down": "Knockback -%.5g%%"
+   },
+   {
+    "base": -6.0,
+    "up": "MP usage +%.5g%%",
+    "down": "MP usage -%.5g%%"
+   }
+  ],
+  "1124": [
+   {
+    "base": -9.0,
+    "up": "Attack time +%.5g%%",
+    "down": "Attack time -%.5g%%"
+   },
+   {
+    "base": 9.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": 6.0,
+    "up": "Knockback +%.5g%%",
+    "down": "Knockback -%.5g%%"
+   },
+   {
+    "base": -3.0,
+    "up": "MP usage +%.5g%%",
+    "down": "MP usage -%.5g%%"
+   },
+   {
+    "base": 12.0,
+    "up": "Projectile speed +%.5g%%",
+    "down": "Projectile speed -%.5g%%"
+   }
+  ],
+  "1131": [
+   {
+    "base": 6.0,
+    "up": "Attack time +%.5g%%",
+    "down": "Attack time -%.5g%%"
+   },
+   {
+    "base": 33.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": 27.0,
+    "up": "Knockback +%.5g%%",
+    "down": "Knockback -%.5g%%"
+   },
+   {
+    "base": 3.0,
+    "up": "MP usage +%.5g%%",
+    "down": "MP usage -%.5g%%"
+   },
+   {
+    "base": 0.0,
+    "up": "Projectile speed +%.5g%%",
+    "down": "Projectile speed -%.5g%%"
+   }
+  ],
+  "1132": [
+   {
+    "base": -6.0,
+    "up": "Attack time +%.5g%%",
+    "down": "Attack time -%.5g%%"
+   },
+   {
+    "base": 27.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": 27.0,
+    "up": "Knockback +%.5g%%",
+    "down": "Knockback -%.5g%%"
+   },
+   {
+    "base": 6.0,
+    "up": "MP usage +%.5g%%",
+    "down": "MP usage -%.5g%%"
+   },
+   {
+    "base": -3.0,
+    "up": "Projectile speed +%.5g%%",
+    "down": "Projectile speed -%.5g%%"
+   }
+  ],
+  "1133": [
+   {
+    "base": -9.0,
+    "up": "Attack time +%.5g%%",
+    "down": "Attack time -%.5g%%"
+   },
+   {
+    "base": 6.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": 9.0,
+    "up": "Knockback +%.5g%%",
+    "down": "Knockback -%.5g%%"
+   },
+   {
+    "base": 0.0,
+    "up": "MP usage +%.5g%%",
+    "down": "MP usage -%.5g%%"
+   }
+  ],
+  "1134": [
+   {
+    "base": -12.0,
+    "up": "Attack time +%.5g%%",
+    "down": "Attack time -%.5g%%"
+   },
+   {
+    "base": 3.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": 9.0,
+    "up": "Knockback +%.5g%%",
+    "down": "Knockback -%.5g%%"
+   },
+   {
+    "base": 0.0,
+    "up": "MP usage +%.5g%%",
+    "down": "MP usage -%.5g%%"
+   },
+   {
+    "base": 15.0,
+    "up": "Projectile speed +%.5g%%",
+    "down": "Projectile speed -%.5g%%"
+   }
+  ],
+  "1141": [
+   {
+    "base": -3.0,
+    "up": "Attack time +%.5g%%",
+    "down": "Attack time -%.5g%%"
+   },
+   {
+    "base": 21.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": 21.0,
+    "up": "Knockback +%.5g%%",
+    "down": "Knockback -%.5g%%"
+   },
+   {
+    "base": 18.0,
+    "up": "MP usage +%.5g%%",
+    "down": "MP usage -%.5g%%"
+   },
+   {
+    "base": 0.0,
+    "up": "Projectile speed +%.5g%%",
+    "down": "Projectile speed -%.5g%%"
+   }
+  ],
+  "1142": [
+   {
+    "base": -12.0,
+    "up": "Attack time +%.5g%%",
+    "down": "Attack time -%.5g%%"
+   },
+   {
+    "base": 15.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": 18.0,
+    "up": "Knockback +%.5g%%",
+    "down": "Knockback -%.5g%%"
+   },
+   {
+    "base": 24.0,
+    "up": "MP usage +%.5g%%",
+    "down": "MP usage -%.5g%%"
+   },
+   {
+    "base": 6.0,
+    "up": "Projectile speed +%.5g%%",
+    "down": "Projectile speed -%.5g%%"
+   }
+  ],
+  "1143": [
+   {
+    "base": -18.0,
+    "up": "Attack time +%.5g%%",
+    "down": "Attack time -%.5g%%"
+   },
+   {
+    "base": -3.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": -3.0,
+    "up": "Knockback +%.5g%%",
+    "down": "Knockback -%.5g%%"
+   },
+   {
+    "base": 21.0,
+    "up": "MP usage +%.5g%%",
+    "down": "MP usage -%.5g%%"
+   }
+  ],
+  "1144": [
+   {
+    "base": -15.0,
+    "up": "Attack time +%.5g%%",
+    "down": "Attack time -%.5g%%"
+   },
+   {
+    "base": -6.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": -3.0,
+    "up": "Knockback +%.5g%%",
+    "down": "Knockback -%.5g%%"
+   },
+   {
+    "base": 21.0,
+    "up": "MP usage +%.5g%%",
+    "down": "MP usage -%.5g%%"
+   },
+   {
+    "base": 18.0,
+    "up": "Projectile speed +%.5g%%",
+    "down": "Projectile speed -%.5g%%"
+   }
+  ],
+  "1211": [
+   {
+    "base": 9.0,
+    "up": "Defense time +%.5g%%",
+    "down": "Defense time -%.5g%%"
+   },
+   {
+    "base": -9.0,
+    "up": "Defense delay +%.5g%%",
+    "down": "Defense delay -%.5g%%"
+   },
+   {
+    "base": -60.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": -21.0,
+    "up": "Bounce +%.5g%%",
+    "down": "Bounce -%.5g%%"
+   }
+  ],
+  "1212": [
+   {
+    "base": 33.0,
+    "up": "HP recovery +%.5g%%",
+    "down": "HP recovery -%.5g%%"
+   },
+   {
+    "base": 9.0,
+    "up": "BP recovery +%.5g%%",
+    "down": "BP recovery -%.5g%%"
+   },
+   {
+    "base": 9.0,
+    "up": "MP recovery +%.5g%%",
+    "down": "MP recovery -%.5g%%"
+   }
+  ],
+  "1213": [
+   {
+    "base": 24.0,
+    "up": "Hit delay +%.5g%%",
+    "down": "Hit delay -%.5g%%"
+   },
+   {
+    "base": -15.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": 0.0,
+    "up": "Bounce +%.5g%%",
+    "down": "Bounce -%.5g%%"
+   }
+  ],
+  "1214": [
+   {
+    "base": 18.0,
+    "up": "Max speed +%.5g%%",
+    "down": "Max speed -%.5g%%"
+   },
+   {
+    "base": 3.0,
+    "up": "Acceleration +%.5g%%",
+    "down": "Acceleration -%.5g%%"
+   },
+   {
+    "base": -12.0,
+    "up": "BP usage +%.5g%%",
+    "down": "BP usage -%.5g%%"
+   }
+  ],
+  "1221": [
+   {
+    "base": 6.0,
+    "up": "Defense time +%.5g%%",
+    "down": "Defense time -%.5g%%"
+   },
+   {
+    "base": -12.0,
+    "up": "Defense delay +%.5g%%",
+    "down": "Defense delay -%.5g%%"
+   },
+   {
+    "base": -54.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": -30.0,
+    "up": "Bounce +%.5g%%",
+    "down": "Bounce -%.5g%%"
+   }
+  ],
+  "1222": [
+   {
+    "base": 9.0,
+    "up": "HP recovery +%.5g%%",
+    "down": "HP recovery -%.5g%%"
+   },
+   {
+    "base": 12.0,
+    "up": "BP recovery +%.5g%%",
+    "down": "BP recovery -%.5g%%"
+   },
+   {
+    "base": 36.0,
+    "up": "MP recovery +%.5g%%",
+    "down": "MP recovery -%.5g%%"
+   }
+  ],
+  "1223": [
+   {
+    "base": -21.0,
+    "up": "Hit delay +%.5g%%",
+    "down": "Hit delay -%.5g%%"
+   },
+   {
+    "base": -12.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": 21.0,
+    "up": "Bounce +%.5g%%",
+    "down": "Bounce -%.5g%%"
+   }
+  ],
+  "1224": [
+   {
+    "base": 9.0,
+    "up": "Max speed +%.5g%%",
+    "down": "Max speed -%.5g%%"
+   },
+   {
+    "base": 30.0,
+    "up": "Acceleration +%.5g%%",
+    "down": "Acceleration -%.5g%%"
+   },
+   {
+    "base": -3.0,
+    "up": "BP usage +%.5g%%",
+    "down": "BP usage -%.5g%%"
+   }
+  ],
+  "1231": [
+   {
+    "base": 12.0,
+    "up": "Defense time +%.5g%%",
+    "down": "Defense time -%.5g%%"
+   },
+   {
+    "base": -6.0,
+    "up": "Defense delay +%.5g%%",
+    "down": "Defense delay -%.5g%%"
+   },
+   {
+    "base": -30.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": -60.0,
+    "up": "Bounce +%.5g%%",
+    "down": "Bounce -%.5g%%"
+   }
+  ],
+  "1232": [
+   {
+    "base": 21.0,
+    "up": "HP recovery +%.5g%%",
+    "down": "HP recovery -%.5g%%"
+   },
+   {
+    "base": 15.0,
+    "up": "BP recovery +%.5g%%",
+    "down": "BP recovery -%.5g%%"
+   },
+   {
+    "base": 24.0,
+    "up": "MP recovery +%.5g%%",
+    "down": "MP recovery -%.5g%%"
+   }
+  ],
+  "1233": [
+   {
+    "base": 0.0,
+    "up": "Hit delay +%.5g%%",
+    "down": "Hit delay -%.5g%%"
+   },
+   {
+    "base": -9.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": -30.0,
+    "up": "Bounce +%.5g%%",
+    "down": "Bounce -%.5g%%"
+   }
+  ],
+  "1234": [
+   {
+    "base": 15.0,
+    "up": "Max speed +%.5g%%",
+    "down": "Max speed -%.5g%%"
+   },
+   {
+    "base": 18.0,
+    "up": "Acceleration +%.5g%%",
+    "down": "Acceleration -%.5g%%"
+   },
+   {
+    "base": -6.0,
+    "up": "BP usage +%.5g%%",
+    "down": "BP usage -%.5g%%"
+   }
+  ],
+  "1241": [
+   {
+    "base": 15.0,
+    "up": "Defense time +%.5g%%",
+    "down": "Defense time -%.5g%%"
+   },
+   {
+    "base": -3.0,
+    "up": "Defense delay +%.5g%%",
+    "down": "Defense delay -%.5g%%"
+   },
+   {
+    "base": -42.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": -51.0,
+    "up": "Bounce +%.5g%%",
+    "down": "Bounce -%.5g%%"
+   }
+  ],
+  "1242": [
+   {
+    "base": 15.0,
+    "up": "HP recovery +%.5g%%",
+    "down": "HP recovery -%.5g%%"
+   },
+   {
+    "base": 21.0,
+    "up": "BP recovery +%.5g%%",
+    "down": "BP recovery -%.5g%%"
+   },
+   {
+    "base": 21.0,
+    "up": "MP recovery +%.5g%%",
+    "down": "MP recovery -%.5g%%"
+   }
+  ],
+  "1243": [
+   {
+    "base": -18.0,
+    "up": "Hit delay +%.5g%%",
+    "down": "Hit delay -%.5g%%"
+   },
+   {
+    "base": -6.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": -21.0,
+    "up": "Bounce +%.5g%%",
+    "down": "Bounce -%.5g%%"
+   }
+  ],
+  "1244": [
+   {
+    "base": 30.0,
+    "up": "Max speed +%.5g%%",
+    "down": "Max speed -%.5g%%"
+   },
+   {
+    "base": -3.0,
+    "up": "Acceleration +%.5g%%",
+    "down": "Acceleration -%.5g%%"
+   },
+   {
+    "base": 6.0,
+    "up": "BP usage +%.5g%%",
+    "down": "BP usage -%.5g%%"
+   }
+  ],
+  "1311": [
+   {
+    "base": -3.0,
+    "up": "Attack time +%.5g%%",
+    "down": "Attack time -%.5g%%"
+   },
+   {
+    "base": 6.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": 9.0,
+    "up": "Knockback +%.5g%%",
+    "down": "Knockback -%.5g%%"
+   },
+   {
+    "base": 12.0,
+    "up": "MP usage +%.5g%%",
+    "down": "MP usage -%.5g%%"
+   },
+   {
+    "base": 0.0,
+    "up": "Projectile speed +%.5g%%",
+    "down": "Projectile speed -%.5g%%"
+   }
+  ],
+  "1312": [
+   {
+    "base": -3.0,
+    "up": "Attack time +%.5g%%",
+    "down": "Attack time -%.5g%%"
+   },
+   {
+    "base": 6.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": 9.0,
+    "up": "Knockback +%.5g%%",
+    "down": "Knockback -%.5g%%"
+   },
+   {
+    "base": 12.0,
+    "up": "MP usage +%.5g%%",
+    "down": "MP usage -%.5g%%"
+   },
+   {
+    "base": 0.0,
+    "up": "Projectile speed +%.5g%%",
+    "down": "Projectile speed -%.5g%%"
+   }
+  ],
+  "1321": [
+   {
+    "base": 3.0,
+    "up": "Attack time +%.5g%%",
+    "down": "Attack time -%.5g%%"
+   },
+   {
+    "base": 39.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": 9.0,
+    "up": "Knockback +%.5g%%",
+    "down": "Knockback -%.5g%%"
+   },
+   {
+    "base": 0.0,
+    "up": "MP usage +%.5g%%",
+    "down": "MP usage -%.5g%%"
+   },
+   {
+    "base": 0.0,
+    "up": "Projectile speed +%.5g%%",
+    "down": "Projectile speed -%.5g%%"
+   }
+  ],
+  "1322": [
+   {
+    "base": 3.0,
+    "up": "Attack time +%.5g%%",
+    "down": "Attack time -%.5g%%"
+   },
+   {
+    "base": 39.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": 9.0,
+    "up": "Knockback +%.5g%%",
+    "down": "Knockback -%.5g%%"
+   },
+   {
+    "base": 0.0,
+    "up": "MP usage +%.5g%%",
+    "down": "MP usage -%.5g%%"
+   },
+   {
+    "base": 0.0,
+    "up": "Projectile speed +%.5g%%",
+    "down": "Projectile speed -%.5g%%"
+   }
+  ],
+  "1331": [
+   {
+    "base": 0.0,
+    "up": "Attack time +%.5g%%",
+    "down": "Attack time -%.5g%%"
+   },
+   {
+    "base": 12.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": 24.0,
+    "up": "Knockback +%.5g%%",
+    "down": "Knockback -%.5g%%"
+   },
+   {
+    "base": 18.0,
+    "up": "MP usage +%.5g%%",
+    "down": "MP usage -%.5g%%"
+   },
+   {
+    "base": 0.0,
+    "up": "Projectile speed +%.5g%%",
+    "down": "Projectile speed -%.5g%%"
+   }
+  ],
+  "1332": [
+   {
+    "base": 0.0,
+    "up": "Attack time +%.5g%%",
+    "down": "Attack time -%.5g%%"
+   },
+   {
+    "base": 12.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": 24.0,
+    "up": "Knockback +%.5g%%",
+    "down": "Knockback -%.5g%%"
+   },
+   {
+    "base": 18.0,
+    "up": "MP usage +%.5g%%",
+    "down": "MP usage -%.5g%%"
+   },
+   {
+    "base": 0.0,
+    "up": "Projectile speed +%.5g%%",
+    "down": "Projectile speed -%.5g%%"
+   }
+  ],
+  "1341": [
+   {
+    "base": -6.0,
+    "up": "Attack time +%.5g%%",
+    "down": "Attack time -%.5g%%"
+   },
+   {
+    "base": 12.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": 9.0,
+    "up": "Knockback +%.5g%%",
+    "down": "Knockback -%.5g%%"
+   },
+   {
+    "base": 6.0,
+    "up": "MP usage +%.5g%%",
+    "down": "MP usage -%.5g%%"
+   },
+   {
+    "base": 33.0,
+    "up": "Projectile speed +%.5g%%",
+    "down": "Projectile speed -%.5g%%"
+   }
+  ],
+  "1342": [
+   {
+    "base": -6.0,
+    "up": "Attack time +%.5g%%",
+    "down": "Attack time -%.5g%%"
+   },
+   {
+    "base": 12.0,
+    "up": "Damage +%.5g%%",
+    "down": "Damage -%.5g%%"
+   },
+   {
+    "base": 9.0,
+    "up": "Knockback +%.5g%%",
+    "down": "Knockback -%.5g%%"
+   },
+   {
+    "base": 6.0,
+    "up": "MP usage +%.5g%%",
+    "down": "MP usage -%.5g%%"
+   },
+   {
+    "base": 33.0,
+    "up": "Projectile speed +%.5g%%",
+    "down": "Projectile speed -%.5g%%"
+   }
+  ]
+ }
+}

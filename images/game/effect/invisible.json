@@ -1,0 +1,131 @@
+{
+ "source_bitmap": "invisible-d.bmp",
+ "color_key": [
+  0,
+  0,
+  0
+ ],
+ "frames": [
+  {
+   "rect": [
+    0,
+    0,
+    65,
+    61
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    30,
+    48
+   ]
+  },
+  {
+   "rect": [
+    65,
+    0,
+    125,
+    93
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    30,
+    42
+   ]
+  },
+  {
+   "rect": [
+    125,
+    0,
+    181,
+    79
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    27,
+    28
+   ]
+  },
+  {
+   "rect": [
+    181,
+    0,
+    255,
+    67
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    36,
+    17
+   ]
+  },
+  {
+   "rect": [
+    255,
+    0,
+    336,
+    55
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    38,
+    12
+   ]
+  }
+ ],
+ "image": "invisible.png"
+}

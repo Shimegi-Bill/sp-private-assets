@@ -1,0 +1,59 @@
+{
+ "source_bitmap": "\u00b9\u00e6\u00be\u00ee\u00bc\u00ba\u00b0\u00f8 \u00c0\u00cc\u00c6\u00e5\u00c6\u00ae.bmp",
+ "color_key": [
+  0,
+  0,
+  0
+ ],
+ "frames": [
+  {
+   "rect": [
+    3,
+    3,
+    150,
+    151
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    73,
+    73
+   ]
+  },
+  {
+   "rect": [
+    154,
+    3,
+    286,
+    142
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    66,
+    73
+   ]
+  }
+ ],
+ "image": "char9_defense.png"
+}

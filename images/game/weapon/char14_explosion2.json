@@ -1,0 +1,155 @@
+{
+ "source_bitmap": "cha2_explosion2-d.bmp",
+ "color_key": [
+  0,
+  0,
+  0
+ ],
+ "frames": [
+  {
+   "rect": [
+    0,
+    0,
+    48,
+    55
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    25,
+    27
+   ]
+  },
+  {
+   "rect": [
+    48,
+    0,
+    105,
+    63
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    29,
+    32
+   ]
+  },
+  {
+   "rect": [
+    105,
+    0,
+    172,
+    71
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    33,
+    36
+   ]
+  },
+  {
+   "rect": [
+    172,
+    0,
+    248,
+    74
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    36,
+    37
+   ]
+  },
+  {
+   "rect": [
+    248,
+    0,
+    324,
+    74
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    39,
+    37
+   ]
+  },
+  {
+   "rect": [
+    24,
+    55,
+    38,
+    69
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    7,
+    7
+   ]
+  }
+ ],
+ "image": "char14_explosion2.png"
+}

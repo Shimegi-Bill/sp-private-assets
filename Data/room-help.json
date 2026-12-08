@@ -1,0 +1,596 @@
+{
+ "MAP_BIGBATTLE": [
+  "(Sanctuary of Ancient)",
+  "",
+  "Build for Big Match Survival, it",
+  "does not have any element type.",
+  "There is only open ground, with",
+  "no trap, healing or teleport portal.",
+  "Survival of the fittest."
+ ],
+ "MAP_DUNGEON": [
+  "",
+  "(Dungeon of the Dead : Neutral)",
+  "Set in the underground dungeon.",
+  "This maze changes its shape",
+  "with each game and is infested with",
+  "undead monster and traps."
+ ],
+ "MAP_FOREST": [
+  "",
+  "(The Strange Forest)",
+  "A map which is set in the Strange",
+  "Forest, which is normally used for Quests",
+  "Modes and to fight with NPCs. This",
+  "map would changes its shape,",
+  "depending on the game modes."
+ ],
+ "MAP_FUSION": [
+  "",
+  "(Fusion Map : Neutral)",
+  "3 different battle fields are available:",
+  "Forest, Flame and Dungeon.",
+  "A map will be selected randomly",
+  "with each map having different layout",
+  "and requires different tactics and",
+  "strategies to play in this map."
+ ],
+ "MAP_FUSION_TWO": [
+  "Fusion Map II",
+  "",
+  "Dungeon for Big Match Death Match,",
+  "Each team starts at their team zone",
+  "which is highlighted by the team orb.",
+  "Standing next to the team ord will",
+  "grant team member critical attack.",
+  "Map changes every 10 rounds."
+ ],
+ "MAP_ICE": [
+  "",
+  "(Ice Ice Baby : Water)",
+  "The walls are reflective and missiles",
+  "can be reflected by the walls.",
+  "Due to the low friction of this map",
+  "ranged attack based flying characters",
+  "will have the advantage in this map."
+ ],
+ "MAP_ICERINK": [
+  "Ice Rink",
+  "",
+  "A slippery ice rink for ice hockey.",
+  "The goal post is inside the field",
+  "and guarded by NPC goal keeper.",
+  "Leaving you free to focus on trying",
+  "to score a goal for the team."
+ ],
+ "MAP_MOLE": [
+  "",
+  "(Mole Mine: Earth)",
+  "9 pits are found in the map.",
+  "Moles live within these pits,",
+  "digging up gold, tree roots and",
+  "dangerous explosives."
+ ],
+ "MAP_PIRATE": [
+  "",
+  "(Sea Over Sea : Water)",
+  "The boat shakes a little, and when it gets",
+  "too violent, the characters will not be able",
+  "to use long range attacks. The deck",
+  "is very narrow. So, the short ranged",
+  "attack based characters will have",
+  "an advantage above all others."
+ ],
+ "MAP_RACING": [
+  "",
+  "(Race Tracks: Neutral)",
+  "Tracks are available in 3 type:",
+  "Forest, Flame, and Dungeon.",
+  "A track is randomly generated,",
+  "and each of the track will have",
+  "different challenges."
+ ],
+ "MAP_REDDRAGON": [
+  "",
+  "(Palace of the Red Dragon)",
+  "This is where the Red Dragon",
+  "lurks and spread its evil power.",
+  "Uncover and destroy the Dark",
+  "Orb to go deeper into the lava",
+  "plateau and face the Red Dragon."
+ ],
+ "MAP_SACTUARY": [
+  "",
+  "(Stairway to Forgotten Wind : Wind)",
+  "This is a ruin that floats in the sky,",
+  "and is always windy. All",
+  "range attacks will be affected",
+  "by the blowing wind. Characters",
+  "can be healed in the magical zone",
+  "situated in the middle of the map."
+ ],
+ "MAP_SANCTUARY": [
+  "Ancient Sanctuary II",
+  "",
+  "It is a long and narrow map made",
+  "for Big Match Auto Team.",
+  "The limited space is a curse and a",
+  "blessing. There is no where to hide",
+  "from range attack and Magic shot."
+ ],
+ "MAP_STADIUM": [
+  "",
+  "(Lake of Snow: Water)",
+  "This is an area where it'll snow",
+  "all the time. The area is",
+  "covered with white snow, and",
+  "the lake in the middle is a",
+  "slippery ice terrain with snowmen",
+  "heavily guarding the lake."
+ ],
+ "MAP_VALLEY": [
+  "",
+  "(Valley of Dark Flame Wings : Fire)",
+  "On the map are cracks, whereby hot lava flames",
+  "would explodes and the border of the map is filled",
+  "with fiery lava harming anyone that are in",
+  "contact with the lava. The portals",
+  "in the corners will warp anyone to the panel",
+  "in the middle of the map."
+ ],
+ "MAP_VILLAGE": [
+  "",
+  "(Vagabond Village : Earth)",
+  "This is a large map, in which",
+  "many different kinds of strategy can be",
+  "used here.",
+  "There are patches of grass where only",
+  "flying characters can pass."
+ ],
+ "MAP_WOOD": [
+  "",
+  "(Wood in Friends : Wind)",
+  "An area where gentle strength of",
+  "the Fairy Tree and evil strength",
+  "of the Devil Tree co-exists.",
+  "The river dividing the map offers",
+  "advantages to flying characters",
+  "over ground and melee character."
+ ],
+ "MODE_ANCIENT_DRAGON": [
+  "",
+  "(Sanctuary of the Dragon)",
+  "The map is shaped like a cross.",
+  "In the middle of the map will be a",
+  "Teleport Exit. The Teleport Portals",
+  "are located at the 4 corners of the",
+  "map. Be extra cautious of the",
+  "lava flames explosions on the cracks."
+ ],
+ "MODE_ASSAULT": [
+  "",
+  "(Assault Mode)",
+  "In this mode, players are divided",
+  "into teams and they'll fight using",
+  "only short range attacks / melee attack",
+  "The game ends when either one of the teams",
+  "is defeated."
+ ],
+ "MODE_AUTOTEAM": [
+  "",
+  "(AutoTeam Survival Mode)",
+  "Players cannot choose their teams",
+  "and are pre-set to their teams automatically.",
+  "Players are divided into two teams,",
+  "and other players can join in the",
+  "game after the game started."
+ ],
+ "MODE_BIGMATCH_AUTOTEAMSURVIVAL": [
+  "Big Match Auto Team Survival",
+  "",
+  "Players are randomly assign to teams",
+  "a massive 20 vs 20 survival match.",
+  "The match will be play endlessly",
+  "until all player has left the room.",
+  "During Sudden Death, all Points and",
+  "Code are at 1.5x bonus."
+ ],
+ "MODE_BIGMATCH_DEATH_MATCH": [
+  "Big Match Death Match",
+  "",
+  "Players are randomly assign a team.",
+  "A large scale 20 vs 20 death match.",
+  "KO'ed player do not revive until 1",
+  "team is wipe out in the match."
+ ],
+ "MODE_BIGMATCH_SURVIVAL": [
+  "Big Match Survival Mode",
+  "",
+  "Fight among 40 characters and",
+  "try to survive. (player+NPC)",
+  "Player may join in even after game",
+  "start. KO NPC to gain amount of",
+  "Point and Code."
+ ],
+ "MODE_CHAMPIONSHIP_ASSULT": [
+  "Champion Title Match - Assualt"
+ ],
+ "MODE_CHAMPIONSHIP_KINGSLAYER": [
+  "Champion Title Match - King Slayer"
+ ],
+ "MODE_CHAMPIONSHIP_TEAM": [
+  "Champion Title Match -Team play"
+ ],
+ "MODE_CHAMPIONSHIP_TOURNAMENT": [
+  "Champion Title Match - Tournament"
+ ],
+ "MODE_COLOSSEUM": [
+  "",
+  "(Arena of Sword and Magic)",
+  "The globes, which are held by",
+  "the statues in the 4 corners of the",
+  "arena, will be activated when the",
+  "statue gets hit. Other than the",
+  "globes, the magical zones at each",
+  "corners can be use for regeneration."
+ ],
+ "MODE_COMMUNITY": [
+  "Community Mode",
+  "(Community Mode)",
+  "A mode for players to chat and",
+  "practice their skills. Here, all characters",
+  "cannot be KO-ed. During the game,",
+  "a high percentage of Codes are",
+  "generated. Also, Tradings and",
+  "Card Fusions can be perform here."
+ ],
+ "MODE_DODGE": [
+  "",
+  "(Dodge Mode)",
+  "The team with a player that",
+  "survives by avoiding the",
+  "snowballs thrown by the",
+  "snowmen the longest wins.",
+  "Only the movements and boosters keys",
+  "can be used in this Game Mode."
+ ],
+ "MODE_DUEL": [
+  "",
+  "(Duel Mode)",
+  "Players compete 1 VS 1 in this mode.",
+  "When a character is defeated, the",
+  "game restarts 3 seconds later. The",
+  "first player to score 3 KOs wins."
+ ],
+ "MODE_FIGHT": [
+  "(Fight Club)",
+  "The Winner of the Fight stays on",
+  "and the next player will challenge him.",
+  "Others can only watch until it is",
+  "their turn to fight the Winner.",
+  "",
+  "Spectator are allowed."
+ ],
+ "MODE_FLAMEQUEST1": [
+  "",
+  "(Flame: Quest 1 Mode)",
+  "Destroy 3 sealed stones that",
+  "are located  somewhere in the",
+  "palace and the Dark Orb will",
+  "appear. Destroy the Dark",
+  "Orb to complete this quest."
+ ],
+ "MODE_FLAMEQUEST2": [
+  "",
+  "(Flame: Quest 2 Mode)",
+  "Destroy 4 sealed stones that",
+  "are located somewhere in the",
+  "palace and the Magma Golems",
+  "that protect them and the Dark",
+  "Orb will appear."
+ ],
+ "MODE_FLAMEQUEST3": [
+  "",
+  "(Flame: Quest 3 Mode)",
+  "Destroy the 3 sealed stones",
+  "that are located somewhere",
+  "in the palace and the Cerberus",
+  "that protect them and the Dark",
+  "Orb will appear."
+ ],
+ "MODE_FLAMEQUEST4": [
+  "",
+  "(Flame: Quest 4 Mode)",
+  "Destroy the 3 sealed stones",
+  "located somewhere in the",
+  "palace and defeat the Efreets",
+  "to complete the quest."
+ ],
+ "MODE_FLAMEQUEST5": [
+  "",
+  "(Flame: Quest 5 Mode)",
+  "The last palace in the flame",
+  "quest. Defeat the army of Efreets",
+  "and the final boss,",
+  "The Red Dragon!"
+ ],
+ "MODE_FORESTQUEST1": [
+  "",
+  "(Forest: Quest 1 Mode)",
+  "Evade monsters such as Goblins in",
+  "the middle and get the last",
+  "Crystal to complete the quest.",
+  "Good luck!"
+ ],
+ "MODE_FORESTQUEST2": [
+  "",
+  "(Forest: Quest 2 Mode)",
+  "Defeat all monsters that you",
+  "encounter on the way, and",
+  "defeat the final boss 'Orc' to",
+  "complete the quest."
+ ],
+ "MODE_FORESTQUEST3": [
+  "",
+  "(Forest: Quest 3 Mode)",
+  "Defeat all monsters that you",
+  "encounter on the way, and",
+  "defeat the final boss 'Orc",
+  "Mage' to complete the quest."
+ ],
+ "MODE_FORESTQUEST4": [
+  "",
+  "(Forest: Quest 4 Mode)",
+  "Defeat all monsters that you",
+  "encounter on the way, and",
+  "defeat the final boss 'Cyclops'",
+  "to complete the quest."
+ ],
+ "MODE_FORESTQUEST5": [
+  "",
+  "(Forest: Quest 5 Mode)",
+  "Defeat all monsters you",
+  "encounter on the way, and",
+  "defeat the final boss 'Dark",
+  "Fairy' to complete the quest."
+ ],
+ "MODE_ICE_HOCKEY": [
+  "Ice Hockey Mode",
+  "",
+  "Play hockey on slippery ice rink.",
+  "Maximum player allow is 4 vs 4.",
+  "",
+  "First team to score 3 goal wins.",
+  "Players may join anytime, and",
+  "be automatically assign to a team."
+ ],
+ "MODE_KINGSLAYER": [
+  "",
+  "(King Slayer Mode)",
+  "In this mode, there is a King in",
+  "each team. The King is randomly",
+  "selected when the game starts,",
+  "and the team that kills the",
+  "opponent's King wins."
+ ],
+ "MODE_KINGSURVIVAL": [
+  "",
+  "(King Survival Mode)",
+  "Allows you to fight with everyone",
+  "in a survival mode. New users",
+  "can join even after the game",
+  "has started. When you",
+  "becomes the King, you'll",
+  "have unlimited Critical Attacks"
+ ],
+ "MODE_LUCKEY3": [
+  "",
+  "(Lucky 3 Mode)",
+  "Many players may play in one room,",
+  "but they are not divided into teams.",
+  "The first player to score 3 KOs is",
+  "rewarded with a Lucky 3 Point."
+ ],
+ "MODE_MAGICLUCKY3": [
+  "",
+  "(Magic Lucky 3 Mode)",
+  "This is a modified version of the",
+  "Lucky 3 mode. Both short ranged and",
+  "long ranged attack cannot be used.",
+  "Only Magic attacks are allowed.",
+  "Players will need to have a good Card",
+  "Activation Rate for Magic."
+ ],
+ "MODE_MOLE": [
+  "",
+  "(Mole Mode)",
+  "Mole Mode is a game mode",
+  "where everyone can enjoy. You",
+  "catch the moles digging out",
+  "of the tunnel to earn points.",
+  "The team that earns the",
+  "most points wins."
+ ],
+ "MODE_QUEST1": [
+  "",
+  "(Dungeon: Quest 1 Mode)",
+  "Defeat all Skeleton Soldiers",
+  "and collect the Seven Crystals",
+  "along the way to complete",
+  "the quest."
+ ],
+ "MODE_QUEST2": [
+  "",
+  "(Dungeon: Quest 2 Mode)",
+  "Defeat all enemies and obtain",
+  "the Crystal in the end. Every",
+  "single enemy must be",
+  "defeated to complete this quest."
+ ],
+ "MODE_QUEST3": [
+  "",
+  "(Dungeon: Quest 3 Mode)",
+  "Defeat all enemies and obtain",
+  "the Crystal at the end.",
+  "All enemies must be defeated",
+  "to complete this quest."
+ ],
+ "MODE_QUEST4": [
+  "",
+  "(Dungeon: Quest 4 Mode)",
+  "Defeat all the enemies and",
+  "collect all the 6 Crystals.",
+  "A powerful army of Gargoyles",
+  "will appear. Defeat them all",
+  "to complete the quest."
+ ],
+ "MODE_QUEST5": [
+  "",
+  "(Dungeon: Quest 5 Mode)",
+  "After you've defeated all the monsters",
+  "in the dungeon, a red portal will be",
+  "opened, and the army of Balrog will",
+  "be waiting for you inside. You must",
+  "defeat them to complete the ques!"
+ ],
+ "MODE_RACE": [
+  "",
+  "(Racing Mode)",
+  "In this game mode, players have",
+  "to avoid traps and obstacles to",
+  "reach the finish line at the end.",
+  "Boots Card are disabled here so",
+  "playing skill is very important."
+ ],
+ "MODE_RECAPTURE_CRYSTAL": [
+  "Crystal Capture Mode",
+  "",
+  "First team to capture all crystals",
+  "from the opponent 4 times to win.",
+  "This is fast and furious 4 vs 4",
+  "game so you better be prepared."
+ ],
+ "MODE_SOCCER": [
+  "",
+  "(Soccer Mode)",
+  "Soccer is popular sports even in",
+  "the World of Survival Project.",
+  "Players can join either teams to",
+  "compete with each other.",
+  "The first team to score 3 Goals wins."
+ ],
+ "MODE_SURVIVAL": [
+  "",
+  "(Survival Mode)",
+  "Players go all out to defeat each",
+  "other in this unlimited combat mode.",
+  "Users can enter the room even after",
+  "the game has started."
+ ],
+ "MODE_SYMBOL": [
+  "",
+  "(Symbol Mode)",
+  "Attack all the symbols in the map and",
+  "change them to your team's color",
+  "to win. This mode requires",
+  "good teamwork to win.",
+  "KO-ed players will be reviveed",
+  "after a short time."
+ ],
+ "MODE_TEAM": [
+  "",
+  "(Team Mode)",
+  "Players are divided into 2 teams.",
+  "Both teams must have an equal",
+  "number of player before starting.",
+  "The game ends when 1 team is defeated.",
+  "Players that joined in later can only",
+  "observe the match."
+ ],
+ "MODE_TOURNAMENT": [
+  "(Tournament)",
+  "Players are divided into teams",
+  "and the players of the teams take",
+  "turns battling each other. The",
+  "Winner stays on and fight with the",
+  "other player of the opposing team.",
+  "",
+  "You will have the match ticket"
+ ],
+ "MODE_TRAINING0": [
+  "",
+  "(Training Mode)",
+  "A mode that can be joined in",
+  "Channel 0. It'll show you the basic,",
+  "yet important actions in Survival Project",
+  "through 5 different missions."
+ ],
+ "MODE_TRAINING1": [
+  "Movement Training Mode",
+  "(Motion Training)",
+  "Avoid the obstacles while",
+  "following at the end of",
+  "the road to get the crystal",
+  "to complete the training."
+ ],
+ "MODE_TRAINING2": [
+  "Short Range Attack Training Mode",
+  "(Short-Range Attack Training)",
+  "Strike the barrels rolling",
+  "to your direction to complete",
+  "the training.",
+  "Turn your direction to strike."
+ ],
+ "MODE_TRAINING3": [
+  "Long-Range Attack Training Mode",
+  "(Long-Range Attack Training)",
+  "Fire your long range attack",
+  "at the target for it to fall down",
+  "to complete the training."
+ ],
+ "MODE_TRAINING4": [
+  "Defense Training Mode",
+  "(Defensive Training)",
+  "Time your defense of the skull's",
+  "attacks to complete the training."
+ ],
+ "MODE_EXMISSION": [
+  "Mission Training Mode",
+  "(Mission Training)",
+  "Fight each NPC through all 12",
+  "NPC characters to complete",
+  "the training."
+ ],
+ "MODE_INFINITY_SURV": [
+  "Infinity Survival II Mode",
+  "(Infinity Survival II Mode)",
+  "The newly upgraded Infinity",
+  "Survival. Defeat opponents within",
+  "the time limit; earning the most",
+  "attack points (O.P) wins."
+ ],
+ "MODE_INFINITY_SYMBOL": [
+  "Infinity Symbol Mode",
+  "(Infinity Symbol Mode)",
+  "Within the time limit, earn P.E",
+  "by knocking out opponents and",
+  "seal stones; the most P.E wins.",
+  "Earning P.E raises card stats."
+ ],
+ "MODE_INFINITY_KING": [
+  "Infinity King Mode",
+  "(Infinity King Mode)",
+  "Each team's top player becomes",
+  "King. Catching a King earns P.E",
+  "for the whole team. Earning a",
+  "grade raises your card stats."
+ ],
+ "MODE_HERO": [
+  "Hero Mode",
+  "(Hero Mode)",
+  "Team sizes can be set freely,",
+  "from 1v7 to 4v4. The larger team",
+  "needs strategic play against the",
+  "smaller, hard-hitting Hero team."
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "source_bitmap": "char3_weapon2-d.bmp",
+ "color_key": [
+  255,
+  255,
+  255
+ ],
+ "frames": [
+  {
+   "rect": [
+    0,
+    0,
+    59,
+    59
+   ],
+   "collision": [
+    13,
+    13,
+    46,
+    46
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    30,
+    29
+   ]
+  },
+  {
+   "rect": [
+    59,
+    0,
+    118,
+    59
+   ],
+   "collision": [
+    13,
+    13,
+    46,
+    47
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    30,
+    29
+   ]
+  },
+  {
+   "rect": [
+    118,
+    0,
+    177,
+    59
+   ],
+   "collision": [
+    13,
+    13,
+    46,
+    46
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    30,
+    29
+   ]
+  }
+ ],
+ "image": "char15_weapon2.png"
+}

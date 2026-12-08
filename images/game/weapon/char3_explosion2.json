@@ -1,0 +1,131 @@
+{
+ "source_bitmap": "char3_explosion2.bmp",
+ "color_key": [
+  0,
+  0,
+  0
+ ],
+ "frames": [
+  {
+   "rect": [
+    0,
+    8,
+    35,
+    43
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    17,
+    17
+   ]
+  },
+  {
+   "rect": [
+    35,
+    6,
+    74,
+    45
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    19,
+    19
+   ]
+  },
+  {
+   "rect": [
+    74,
+    4,
+    117,
+    47
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    21,
+    21
+   ]
+  },
+  {
+   "rect": [
+    117,
+    2,
+    164,
+    49
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    23,
+    23
+   ]
+  },
+  {
+   "rect": [
+    164,
+    0,
+    215,
+    51
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    25,
+    25
+   ]
+  }
+ ],
+ "image": "char3_explosion2.png"
+}

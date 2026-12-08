@@ -1,0 +1,107 @@
+{
+ "source_bitmap": "MergeImg.bmp",
+ "color_key": [
+  0,
+  0,
+  0
+ ],
+ "frames": [
+  {
+   "rect": [
+    0,
+    0,
+    86,
+    84
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    43,
+    41
+   ]
+  },
+  {
+   "rect": [
+    120,
+    0,
+    236,
+    116
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    57,
+    59
+   ]
+  },
+  {
+   "rect": [
+    240,
+    0,
+    359,
+    116
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    59,
+    58
+   ]
+  },
+  {
+   "rect": [
+    360,
+    0,
+    480,
+    117
+   ],
+   "collision": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "collision2": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "hotspot": [
+    59,
+    58
+   ]
+  }
+ ],
+ "image": "char10_explosion1.png"
+}

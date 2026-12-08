@@ -1,0 +1,7 @@
+/*
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+  Cache-Control: public, max-age=31536000, immutable
+/fast_manifest.json
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=300
